@@ -1,0 +1,48 @@
+.title{
+    color:#121A21;
+    font-weight: bold;
+    margin-top: 80px;
+}
+.paraqraf{
+    color: #78828F ;
+    width: 600px;
+    font-size: 18px;
+}
+.categoriesBox{
+    display: flex;
+    gap: 20px;
+}
+.categoryImage{
+    width: 250px;
+    height: auto;
+}
+.categoryTitle{
+    color: #1E252D;
+    margin: 0;
+    text-decoration: uppercase;
+}
+.categoryPrice{
+    color: #212B36;
+}
+.categoryButton{
+    color: #78828F ;
+
+}
+.categoryitems{
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+.categorywrites{
+    padding-right: 16px;
+    padding-left: 16px;
+    margin-bottom: 8px;
+}
+.categories{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.categoryitems{
+    width: 250px;
+    margin-left: 20px;
+}

@@ -1,0 +1,39 @@
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #d3cece;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    z-index: 1000;
+    background-color: white;
+}
+.NavbarLogo{
+    height: 50px;
+}
+.NavbarRight{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    
+}
+.NavbarotherButton{
+    margin-right: 20px;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    font-size: 18px;
+    padding: 8px;
+    padding-bottom: 4px;
+
+}
+.NavbarWhatsapbutton{
+     background-color: #25D366; 
+     border: none;
+     border-radius: 10px;
+     font-size: 20px;
+     padding: 8px;
+     padding-bottom: 4px;
+     color: white;
+}

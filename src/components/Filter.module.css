@@ -1,0 +1,67 @@
+.Filter{
+    border-radius: 25px;
+    box-shadow: 0px 4px 10px black;
+    max-width: 1088px;
+    height: 182px;
+    position: relative;
+    left: 200px;
+    top: -50px;
+    z-index: 10;
+    background-color: #FFFFFF;
+    padding: 18px;
+}
+.FilterCars{
+  background-color: #C4FF26;
+  color: #111827;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0px 28px;
+  max-width: 152px;
+  height: 48px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+}
+.FilterSelection{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 200px; 
+    padding: 12px 16px;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db; 
+    border-radius: 12px; 
+    font-size: 15px;
+    color: #111827;
+}
+.FilterSelection:hover {
+  border-color: greenyellow; 
+  outline: 2px solid greenyellow; 
+  outline-offset: 2px;
+}
+.FilterButtons{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.FilterName{
+    font-weight: 700; 
+    font-size: 16px; 
+    letter-spacing: 1.5px; 
+    color: #343a40;
+    text-transform: uppercase;
+    
+}
+.ParaqrafBox{
+    margin-top: 26px;
+}
+.FilterParaqraf2{
+    color: gray;
+}
+.FilterParaqraf {
+    color: gray;
+}

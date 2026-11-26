@@ -1,0 +1,85 @@
+.HeroBackgorund{
+  position: relative;
+  width: 100%;
+}
+.HeroImg img{
+  width: 100%;
+  display: block;
+  z-index: 1;
+}
+.HeroWrites{
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  text-align: right;
+  max-width: 600px;
+  z-index: 2;
+}
+.dark-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  opacity: 0.4;
+}
+.HeroAbout{
+  color: #C4F82A; 
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.18em; 
+  text-transform: uppercase;
+}
+.HeroTitle{
+  color: white;
+  font-size: 60px; 
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  flex-wrap: wrap;
+  max-width: 500px;
+}
+.HeroParaqraf{
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 448px;
+  flex-wrap: wrap;
+}
+.CarsButton{
+  background-color: #C4FF26;
+  color: #111827;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+}
+.HeroCallBtn{
+  background-color: #25D366;
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+}
+.HeroButtons{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
